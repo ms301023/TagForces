@@ -1,70 +1,229 @@
-# Getting Started with Create React App
+# 🚀 TagForce — Codeforces Problem Finder
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+TagForce is a full-stack web application designed to simplify Codeforces problem discovery using intelligent tag-based filtering and dynamic search capabilities.
 
-## Available Scripts
+Built using **React**, **FastAPI**, and the **Codeforces API**, the platform helps competitive programmers efficiently search and filter problems based on rating, difficulty, tags, and problem count.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- 🔍 Search Codeforces problems using tags
+- 🎯 Dynamic filtering by:
+  - Rating
+  - Difficulty
+  - Problem count
+- ⚡ FastAPI backend with optimized API responses
+- 💻 Responsive and modern React frontend
+- 🔄 Real-time data fetching using Codeforces public APIs
+- 📱 Clean and user-friendly UI
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Frontend
+- React.js
+- JavaScript
+- HTML/CSS
+- Tailwind CSS
 
-### `npm run build`
+### Backend
+- FastAPI
+- Python
+- REST APIs
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### APIs
+- Codeforces Public API
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📂 Project Structure
 
-### `npm run eject`
+```bash
+TagForces/
+│
+├── backend/
+│   ├── main.py
+│   ├── routes/
+│   ├── services/
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   ├── components/
+│   ├── pages/
+│   └── package.json
+│
+└── README.md
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ Installation & Setup
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 1️⃣ Clone the Repository
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+git clone https://github.com/ms301023/TagForces.git
+cd TagForces
+```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🔧 Backend Setup (FastAPI)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Navigate to backend directory
 
-### Code Splitting
+```bash
+cd backend
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Create virtual environment
 
-### Analyzing the Bundle Size
+```bash
+python -m venv venv
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Activate virtual environment
 
-### Making a Progressive Web App
+#### Windows
+```bash
+venv\Scripts\activate
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+#### Mac/Linux
+```bash
+source venv/bin/activate
+```
 
-### Advanced Configuration
+### Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+pip install -r requirements.txt
+```
 
-### Deployment
+### Run FastAPI server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+uvicorn main:app --reload
+```
 
-### `npm run build` fails to minify
+Backend runs on:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+http://127.0.0.1:8000
+```
+
+---
+
+## 💻 Frontend Setup (React)
+
+### Navigate to frontend directory
+
+```bash
+cd frontend
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start development server
+
+```bash
+npm run dev
+```
+
+Frontend runs on:
+
+```bash
+http://localhost:5173
+```
+
+---
+
+## 📸 Screenshots
+
+### Home Page
+<img width="100%" alt="TagForce Home" src="YOUR_SCREENSHOT_LINK_HERE"/>
+
+### Problem Filtering
+<img width="100%" alt="Filtering UI" src="YOUR_SCREENSHOT_LINK_HERE"/>
+
+---
+
+## 🔍 API Endpoints
+
+### Get Problems
+
+```http
+GET /problems
+```
+
+### Filter Problems
+
+```http
+GET /problems?rating=1200&tag=dp
+```
+
+---
+
+## 🎯 Future Improvements
+
+- ✅ User authentication
+- ✅ Bookmark favorite problems
+- ✅ Contest recommendation system
+- ✅ AI-powered problem suggestions
+- ✅ Personalized learning roadmap
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add feature"
+```
+
+4. Push to GitHub
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👩‍💻 Author
+
+### Meethi Saxena
+
+- GitHub: https://github.com/ms301023
+- LinkedIn: YOUR_LINKEDIN_LINK
+- LeetCode: YOUR_LEETCODE_LINK
+
+---
+
+## ⭐ Support
+
+If you liked the project, consider giving it a ⭐ on GitHub!
