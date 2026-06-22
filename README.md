@@ -219,8 +219,8 @@ This project is licensed under the MIT License.
 ### Meethi Saxena
 
 - GitHub: https://github.com/ms301023
-- LinkedIn: YOUR_LINKEDIN_LINK
-- LeetCode: YOUR_LEETCODE_LINK
+- LinkedIn: https://www.linkedin.com/in/meethi-saxena-9828122bb/
+- LeetCode: https://leetcode.com/u/solver_1111/
 
 ---
 
